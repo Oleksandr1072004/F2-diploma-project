@@ -37,4 +37,4 @@
 | Резервне копіювання | RPO ≤ 1 год, RTO ≤ 4 год |
 
 
-![Docs Quality](https://github.com/ваш_логін/F2-diploma-project/actions/workflows/docs-quality.yml)
+![Docs Quality](https://github.com/Oleksandr1072004/F2-diploma-project/actions/workflows/docs-quality.yml)
