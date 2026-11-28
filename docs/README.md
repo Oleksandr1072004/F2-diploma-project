@@ -35,3 +35,6 @@
 | Надійність | Circuit Breaker, Retry, доступність 99.5% |
 | Observability | OpenTelemetry, Prometheus, Grafana, Jaeger |
 | Резервне копіювання | RPO ≤ 1 год, RTO ≤ 4 год |
+
+
+![Docs Quality](https://github.com/ваш_логін/F2-diploma-project/actions/workflows/docs-quality.yml/badge.svg)
