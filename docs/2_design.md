@@ -17,3 +17,8 @@
 ### 2.5. API Contracts
 
 <img width="1279" height="782" alt="image" src="https://github.com/user-attachments/assets/63f65405-e222-4e36-ba4b-e08f0f0dc87d" />
+
+
+### 2.8. Use Case Diagram
+
+<img width="847" height="650" alt="image" src="https://github.com/user-attachments/assets/f295e458-66b1-49d1-8991-2f3f44ab11b8" />
